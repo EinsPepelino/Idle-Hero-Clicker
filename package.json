@@ -1,0 +1,19 @@
+{
+  "name": "game-of-the-century",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.mjs",
+    "sim": "esbuild tools/balance-sim/sim.ts --bundle --platform=node --format=esm --outfile=tools/balance-sim/out.mjs && node tools/balance-sim/out.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vitest": "^5.1.2"
+  }
+}

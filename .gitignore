@@ -1,0 +1,9 @@
+node_modules/
+dist/
+server/feedback/
+# Lokale Nutzerdaten (Konten, Passwort-Liste, Spielstände) – niemals committen!
+server/data/
+tools/balance-sim/out.mjs
+sim-sandbox/
+*.local
+.DS_Store
